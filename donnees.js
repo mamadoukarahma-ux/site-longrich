@@ -21,6 +21,16 @@ window.SITE = {
   ],
   "produits": [
     {
+      "id": "the-vert-longrich-mx4k1dc0",
+      "icone": "🛍️",
+      "image": "images/the-vert-longrich-mx4k1dc0.jpg",
+      "nom": "Thé vert longrich",
+      "categorie": "Hygiène",
+      "prix": 8000,
+      "description": "Thé bien-être qui améliore la digestion, purifie l'organisme, stimule la circulation et aide à brûler les graisses.",
+      "disponible": true
+    },
+    {
       "id": "cordyceps-militaris-mx4jxd88",
       "icone": "🛍️",
       "image": "images/cordyceps-militaris-mx4jxd88.jpg",
