@@ -21,6 +21,16 @@ window.SITE = {
   ],
   "produits": [
     {
+      "id": "berryl-oil-mx4j5w2w",
+      "icone": "🛍️",
+      "image": "images/berryl-oil-mx4j5w2w.jpg",
+      "nom": "Berryl oil",
+      "categorie": "Compléments alimentaires",
+      "prix": 36500,
+      "description": "Capsules d'huile d'argousier (Sea Buckthorn) offrant un puissant effet antioxydant pour protéger le cœur et revitaliser la peau et les cheveux",
+      "disponible": true
+    },
+    {
       "id": "libao-longrich-mws4n2k6",
       "icone": "🛍️",
       "image": "images/libao-longrich-mws4n2k6.jpg",
