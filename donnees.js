@@ -21,6 +21,16 @@ window.SITE = {
   ],
   "produits": [
     {
+      "id": "serviette-hygienique-mx4kdxcz",
+      "icone": "🛍️",
+      "image": "images/serviette-hygienique-mx4kdxcz.jpg",
+      "nom": "Serviette hygiénique",
+      "categorie": "Hygiène",
+      "prix": 0,
+      "description": "Serviettes douces, absorbantes et anti-odeurs offrant confort, protection et prévention des infections.",
+      "disponible": true
+    },
+    {
       "id": "senteur-de-bouche-mx4ka0yj",
       "icone": "🛍️",
       "image": "images/senteur-de-bouche-mx4ka0yj.jpg",
