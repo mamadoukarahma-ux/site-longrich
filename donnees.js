@@ -221,16 +221,6 @@ window.SITE = {
       "disponible": true
     },
     {
-      "id": "brown-tea-nutrivrich",
-      "nom": "Thé marron",
-      "categorie": "Bien-être",
-      "prix": 8000,
-      "description": "Thé brun en sachets (15 × 3 g), à déguster chaud à tout moment de la journée.",
-      "image": "images/brown-tea.jpg",
-      "icone": "🍵",
-      "disponible": true
-    },
-    {
       "id": "vitamine-c-a-croquer",
       "nom": "Vitamine C à croquer",
       "categorie": "Compléments alimentaires",
