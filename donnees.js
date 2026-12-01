@@ -21,6 +21,16 @@ window.SITE = {
   ],
   "produits": [
     {
+      "id": "mengqiam-mx4jhvij",
+      "icone": "🛍️",
+      "image": "images/mengqiam-mx4jhvij.jpg",
+      "nom": "Mengqiam",
+      "categorie": "Compléments alimentaires",
+      "prix": 30000,
+      "description": "Gélules dédiées à la santé féminine qui aident à réguler l'équilibre hormonal tout en sublimant l'éclat de la peau.",
+      "disponible": true
+    },
+    {
       "id": "berryl-oil-mx4j5w2w",
       "icone": "🛍️",
       "image": "images/berryl-oil-mx4j5w2w.jpg",
