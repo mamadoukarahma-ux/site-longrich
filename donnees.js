@@ -21,6 +21,16 @@ window.SITE = {
   ],
   "produits": [
     {
+      "id": "goblet-alcalin-mx4jp1yd",
+      "icone": "🛍️",
+      "image": "images/goblet-alcalin-mx4jp1yd.jpg",
+      "nom": "Goblet alcalin",
+      "categorie": "Bien-être",
+      "prix": 60000,
+      "description": "Gourde filtrante et alcalinisante qui rééquilibre le pH de l'eau pour offrir une hydratation optimale et soutenir le bien-être quotidien.",
+      "disponible": true
+    },
+    {
       "id": "mengqiam-mx4jhvij",
       "icone": "🛍️",
       "image": "images/mengqiam-mx4jhvij.jpg",
