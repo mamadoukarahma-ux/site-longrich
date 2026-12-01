@@ -21,6 +21,16 @@ window.SITE = {
   ],
   "produits": [
     {
+      "id": "senteur-de-bouche-mx4ka0yj",
+      "icone": "🛍️",
+      "image": "images/senteur-de-bouche-mx4ka0yj.jpg",
+      "nom": "Senteur de bouche",
+      "categorie": "Hygiène",
+      "prix": 4000,
+      "description": "Spray buccal rafraîchissant au format pratique qui élimine instantanément les mauvaises odeurs pour une sensation de fraîcheur longue durée.",
+      "disponible": true
+    },
+    {
       "id": "the-vert-longrich-mx4k1dc0",
       "icone": "🛍️",
       "image": "images/the-vert-longrich-mx4k1dc0.jpg",
