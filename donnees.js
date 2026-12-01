@@ -26,7 +26,7 @@ window.SITE = {
       "image": "images/serviette-hygienique-mx4kdxcz.jpg",
       "nom": "Serviette hygiénique",
       "categorie": "Hygiène",
-      "prix": 0,
+      "prix": 5000,
       "description": "Serviettes douces, absorbantes et anti-odeurs offrant confort, protection et prévention des infections.",
       "disponible": true
     },
