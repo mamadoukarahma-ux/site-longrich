@@ -21,6 +21,16 @@ window.SITE = {
   ],
   "produits": [
     {
+      "id": "cordyceps-militaris-mx4jxd88",
+      "icone": "🛍️",
+      "image": "images/cordyceps-militaris-mx4jxd88.jpg",
+      "nom": "Cordyceps militaris",
+      "categorie": "Compléments alimentaires",
+      "prix": 87500,
+      "description": "Le Cordyceps Militaris de Longrich associe les vertus d'un champignon adaptogène rare pour procurer une énergie durable sans nervosité. Il combat la fatigue, renforce l'immunité, soutient l'endurance respiratoire et améliore la vitalité générale au quotidien.",
+      "disponible": true
+    },
+    {
       "id": "goblet-alcalin-mx4jp1yd",
       "icone": "🛍️",
       "image": "images/goblet-alcalin-mx4jp1yd.jpg",
